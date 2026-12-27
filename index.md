@@ -14,7 +14,7 @@
 <img src="https://www.electrochem.org/wp-content/uploads/2017/11/ORCID-icon.png" width = "50">
 [See my ORCID profile](https://orcid.org/0000-0001-8208-3206)
 
-<img src="Google_scholar_logo.png" width = "50">
+<img src="Google_scholar_logo.webp" width = "50">
 [Google Scholar profile](https://scholar.google.com/citations?user=qEJ_xHwAAAAJ&hl=en)
 
 <img src="https://play-lh.googleusercontent.com/kMofEFLjobZy_bCuaiDogzBcUT-dz3BBbOrIEjJ-hqOabjK8ieuevGe6wlTD15QzOqw" width = "50">
