@@ -11,14 +11,17 @@
 
 ***
 
-<img src="HBNI_logo.png" width = "50">
-[Ph.D. Thesis Download](http://www.hbni.ac.in/phdthesis/engg/ENGG02201604002.pdf)
-
 <img src="https://www.electrochem.org/wp-content/uploads/2017/11/ORCID-icon.png" width = "50">
 [See my ORCID profile](https://orcid.org/0000-0001-8208-3206)
 
+<img src="Google_scholar_logo.png" width = "50">
+[Google Scholar profile](https://scholar.google.com/citations?user=qEJ_xHwAAAAJ&hl=en)
+
 <img src="https://play-lh.googleusercontent.com/kMofEFLjobZy_bCuaiDogzBcUT-dz3BBbOrIEjJ-hqOabjK8ieuevGe6wlTD15QzOqw" width = "50">
 [https://www.linkedin.com/in/darpan-shukla](www.linkedin.com/in/darpan-shukla)
+
+<img src="HBNI_logo.png" width = "50">
+[Ph.D. Thesis Download](http://www.hbni.ac.in/phdthesis/engg/ENGG02201604002.pdf)
 
 <img src="https://play-lh.googleusercontent.com/lMoItBgdPPVDJsNOVtP26EKHePkwBg-PkuY9NOrc-fumRtTFP4XhpUNk_22syN4Datc=w240-h480-rw" width = "50"> 
 [Go to my Youtube Channel](https://youtube.com/@darpanshukla6471)
